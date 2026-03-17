@@ -1,0 +1,19 @@
+pipeline {
+    agent any
+
+    stages {
+        stage("AppCode Checkout"){
+            steps{
+                git branch:'main', url:'https://github.com/prateekkumawat/git_learn_private.git'
+            }
+        }
+
+        stage("script"){
+          steps {
+            script {
+                sh echo "hello script done"
+            }
+          }
+        }  
+    }
+}
