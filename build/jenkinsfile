@@ -10,9 +10,7 @@ pipeline {
 
         stage("script"){
           steps {
-            script {
-                sh echo "hello script done"
-            }
+                sh 'echo "hello script done" '
           }
         }  
     }
