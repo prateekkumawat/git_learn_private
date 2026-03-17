@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage("AppCode Checkout"){
             steps{
-                git branch:'main', url:'https://github.com/prateekkumawat/git_learn_private.git'
+                git branch:'midea-3', url:'https://github.com/prateekkumawat/git_learn_private.git'
             }
         }
 
